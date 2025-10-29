@@ -1,4 +1,4 @@
-## Hi there 👋 i'm Beatrice Njenga
+## Hi there 👋 I'm Beatrice Njenga
 🚀 Full Stack Developer | Junior Network Engineer
 Passionate about crafting interactive web experiences, building efficient backend systems, and ensuring strong network connectivity. I thrive at the intersection of code, creativity, and connectivity.
 
