@@ -1,5 +1,7 @@
 ## Hi there 👋 I'm Beatrice Njenga
 🚀 Full Stack Developer | Junior Network Engineer
+
+
 Passionate about crafting interactive web experiences, building efficient backend systems, and ensuring strong network connectivity. I thrive at the intersection of code, creativity, and connectivity.
 
 🛠️ Tech Stack
@@ -15,6 +17,7 @@ Cisco Packet Tracer | Wireshark | Git | GitHub | VS Code | Netlify | Vercel
 
 Others:
 Linux | Networking (TCP/IP, LAN/WAN) | Cloud Fundamentals
+
 <!--
 **Beatricenj/Beatricenj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
